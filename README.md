@@ -50,30 +50,5 @@ The long-term vision is to build an AI agent that can:
 5. Adapt its behavior based on feedback.
 6. Improve its performance through continuous refinement.
 
-## 📈 Development Roadmap
-
-- [x] Initial project development
-- [ ] Understand AI agent architecture
-- [ ] Implement agent memory
-- [ ] Integrate an LLM
-- [ ] Implement feedback analysis
-- [ ] Explore adaptive learning mechanisms
-- [ ] Improve autonomous decision-making
-
-## 🎓 Learning Purpose
-
-This project is part of my journey into Artificial Intelligence, Machine Learning, and Agentic AI.
-
-The primary focus is not just building an AI application but understanding how intelligent agents work internally, how they process information, and how they can become more adaptive.
-
-## 👨‍💻 Developer
-
-**Hruturaj**
-
-Computer Science Engineering | AI & ML
-
-Interested in Artificial Intelligence, Machine Learning, and building intelligent AI-powered applications.
-
----
 
 ⭐ If you find this project interesting, consider giving it a star!
